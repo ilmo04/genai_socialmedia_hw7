@@ -1,0 +1,20 @@
+# Install from repo root (same folder as this file):
+#   pip install -r requirements.txt
+#
+# System tools (not installable via pip):
+#   - ffmpeg + ffprobe on PATH — required for lecture TTS→MP3 and final video assembly.
+
+# --- Awesome-O screenplay pipeline (awesome_o/) ---
+pydantic>=2.6
+pydantic-ai>=0.0.22
+
+# --- Shared: Gemini (Awesome-O via pydantic-ai; lecture pipeline via google-genai) ---
+# google-genai: text/vision JSON, TTS, Veo video, file download for generated clips.
+google-genai>=1.56.0
+
+# --- Shared utilities ---
+python-dotenv>=1.0
+tqdm>=4.66
+
+# --- Lecture video pipeline (lecture_agents/): PDF → PNG rasterization ---
+pymupdf>=1.24.0

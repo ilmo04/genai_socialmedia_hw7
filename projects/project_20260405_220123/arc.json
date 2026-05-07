@@ -1,0 +1,70 @@
+{
+  "acts": [
+    {
+      "act_id": "ACT_1",
+      "label": "Introduction: Problem & Solution Framework",
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "purpose": "To engage the audience, introduce the core problem of generating long, coherent documents with AI, explain the limitations of 'one-shot' generation, and present the hierarchical screenplay structure as a conceptual solution framework.",
+      "transition_out": "Now that we understand the overall problem and the hierarchical structure we'll use, let's dive into the first specific agent that helps define our story: the Premise Agent."
+    },
+    {
+      "act_id": "ACT_2",
+      "label": "Defining the Story Premise",
+      "slides": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "purpose": "To introduce the Premise Agent, explain its interactive role in defining core story elements (title, logline, characters, conflict, setting, stakes), and demonstrate its structured JSON output (`premise.json`).",
+      "transition_out": "With our story's core premise firmly established, the next step is to outline its overarching narrative journey, which brings us to the Arc Agent."
+    },
+    {
+      "act_id": "ACT_3",
+      "label": "Structuring the Narrative Arc",
+      "slides": [
+        10,
+        11
+      ],
+      "purpose": "To introduce the Arc Agent, explain how it uses the premise to help structure the story into multiple acts, and showcase the detailed `arc.json` output, including dramatic questions and must-hit beats.",
+      "transition_out": "The story arc provides the high-level plot for each act. Now, let's see how we break down those acts into more manageable narrative segments using the Sequence Agent."
+    },
+    {
+      "act_id": "ACT_4",
+      "label": "Developing Story Sequences",
+      "slides": [
+        12,
+        13
+      ],
+      "purpose": "To introduce the automated Sequence Agent, detailing its inputs (premise, arc, previous sequences) and how it generates granular narrative sequences, exemplified by the `sequence.json` output with goals, emotional tones, and exit beats.",
+      "transition_out": "From sequences, we move to the most granular level of storytelling: the scenes. Let's explore how the Scene Agent brings these sequences to life with specific actions and dialogue."
+    },
+    {
+      "act_id": "ACT_5",
+      "label": "Crafting Detailed Scenes",
+      "slides": [
+        14,
+        15
+      ],
+      "purpose": "To introduce the automated Scene Agent, explaining its role in generating detailed scenes from sequences, and demonstrate the structured `scenes.json` output with sluglines, action blocks, and dialogue.",
+      "transition_out": "We've now seen the full hierarchical process for generating a screenplay. But what if we want to improve the quality of these outputs? This is where Enhancement Agents come in, and we'll also see how this entire architecture can be applied beyond just screenplays."
+    },
+    {
+      "act_id": "ACT_6",
+      "label": "Enhancement & Generalization",
+      "slides": [
+        16,
+        17,
+        18
+      ],
+      "purpose": "To introduce Enhancement Agents for iterative refinement of generated content, demonstrate the broad generalizability of the hierarchical agentic flow to various document types, and set the stage for a practical coding session.",
+      "transition_out": "This concludes our overview of the hierarchical agentic flow for long document generation, its enhancement, and its generalization. Now, let's put these concepts into practice in our coding session."
+    }
+  ]
+}
